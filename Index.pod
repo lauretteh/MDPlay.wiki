@@ -11,7 +11,7 @@
 
 
 
-<title>About This Website</title>
+<title>RMD Site Generator Test Website</title>
 
 <script src="site_libs/header-attrs-2.10/header-attrs.js"></script>
 <script src="site_libs/jquery-1.11.3/jquery.min.js"></script>
@@ -39,6 +39,7 @@
   span.underline{text-decoration: underline;}
   div.column{display: inline-block; vertical-align: top; width: 50%;}
   div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
   ul.task-list{list-style: none;}
     </style>
 
@@ -159,7 +160,6 @@ $(document).ready(function () {
 });
 </script>
 
-
 <!-- tabsets -->
 
 <style type="text/css">
@@ -246,17 +246,50 @@ $(document).ready(function () {
         <li>
   <a href="index.html">Home</a>
 </li>
-<li>
-  <a href="about.html">About</a>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+    Test Pages
+
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="footer.html">Footer Test</a>
+    </li>
+    <li>
+      <a href="tabtest.html">Tab Test</a>
+    </li>
+    <li>
+      <a href="linkingtest.html">Linking Test</a>
+    </li>
+    <li>
+      <a href="imagetest.html">Image Test</a>
+    </li>
+  </ul>
 </li>
-<li>
-  <a href="footer.html">Footer</a>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+    Knowlege Base
+
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="def_bio.html">R </a>
+    </li>
+  </ul>
 </li>
-<li>
-  <a href="tabtest.html">Tab Test</a>
-</li>
-<li>
-  <a href="linkingtest.html">Linking Test</a>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">
+    Defs
+
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="def_bio.html">Bio Defs</a>
+    </li>
+  </ul>
 </li>
       </ul>
       <ul class="nav navbar-nav navbar-right">
@@ -270,17 +303,33 @@ $(document).ready(function () {
 
 
 
-<h1 class="title toc-ignore">About This Website</h1>
+<h1 class="title toc-ignore">RMD Site Generator Test Website</h1>
 
 </div>
 
 
-<p>Text about this website</p>
+<p>Hello, World</p>
 <hr />
 <p>Example of embedding an _Rmd file:</p>
+<hr />
+<p>R version 3.6.0 (2019-04-26) Platform: x86_64-redhat-linux-gnu (64-bit) Running under: CentOS Linux 7 (Core)</p>
+<p>Matrix products: default BLAS/LAPACK: /usr/lib64/R/lib/libRblas.so</p>
+<p>locale: [1] LC_CTYPE=en_US.UTF-8 LC_NUMERIC=C<br />
+[3] LC_TIME=en_US.UTF-8 LC_COLLATE=en_US.UTF-8<br />
+[5] LC_MONETARY=en_US.UTF-8 LC_MESSAGES=en_US.UTF-8<br />
+[7] LC_PAPER=en_US.UTF-8 LC_NAME=C<br />
+[9] LC_ADDRESS=C LC_TELEPHONE=C<br />
+[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C</p>
+<p>attached base packages: [1] stats graphics grDevices utils datasets methods base</p>
+loaded via a namespace (and not attached): [1] compiler_3.6.0 magrittr_2.0.1 fastmap_1.1.0 tools_3.6.0<br />
+[5] htmltools_0.5.2 yaml_2.2.1 stringi_1.7.4 rmarkdown_2.10 [9] knitr_1.33 stringr_1.4.0 xfun_0.25 digest_0.6.27<br />
+[13] rlang_0.4.11 evaluate_0.14<br />
+
 <p>
-Website built on: 2021-09-23 14:24:35
+Built on: 2021-09-29 16:36:24
 </p>
+<hr />
+<p>Notice the two cool way of adding horizontal lines</p>
 <hr />
 
 <style>
